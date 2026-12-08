@@ -1,9 +1,7 @@
 services:
   lidarr:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: lidarr-album-threshold:local
+    image: ghcr.io/lukewarmsodas/lidarr:develop
+    pull_policy: always
     container_name: lidarr
     environment:
       PUID: ${PUID:-1000}
