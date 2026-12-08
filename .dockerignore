@@ -1,0 +1,11 @@
+.git
+**/.git
+work
+**/work
+_output
+_artifacts
+_tests
+node_modules
+**/node_modules
+**/bin
+**/obj
