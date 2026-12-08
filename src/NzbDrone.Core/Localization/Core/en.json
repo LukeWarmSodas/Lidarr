@@ -605,6 +605,8 @@
   "ImportUsingScriptHelpText": "Copy files for importing using a script (ex. for transcoding)",
   "ImportedTo": "Imported To",
   "Importing": "Importing",
+  "AlbumMatchThreshold": "Album Match Threshold",
+  "AlbumMatchThresholdHelpText": "Minimum album match percentage required for automatic import. Lower values accept less certain matches. The per-track match requirement is unchanged.",
   "Inactive": "Inactive",
   "IncludeCustomFormatWhenRenaming": "Include Custom Format when Renaming",
   "IncludeCustomFormatWhenRenamingHelpText": "'Include in {Custom Formats} renaming format'",
