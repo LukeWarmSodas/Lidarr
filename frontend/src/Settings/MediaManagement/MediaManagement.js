@@ -196,6 +196,25 @@ class MediaManagement extends Component {
                         isAdvanced={true}
                         size={sizes.MEDIUM}
                       >
+                        <FormLabel>{translate('AlbumMatchThreshold')}</FormLabel>
+
+                        <FormInputGroup
+                          type={inputTypes.NUMBER}
+                          name="albumMatchThreshold"
+                          unit="%"
+                          min={0}
+                          max={100}
+                          helpText={translate('AlbumMatchThresholdHelpText')}
+                          onChange={onInputChange}
+                          {...settings.albumMatchThreshold}
+                        />
+                      </FormGroup>
+
+                      <FormGroup
+                        advancedSettings={advancedSettings}
+                        isAdvanced={true}
+                        size={sizes.MEDIUM}
+                      >
                         <FormLabel>{translate('SkipFreeSpaceCheck')}</FormLabel>
 
                         <FormInputGroup
